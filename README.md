@@ -366,6 +366,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [web-security-guard](./plugins/web-security-guard)
 - [supply-chain-gate](./plugins/supply-chain-gate)
 - [agent-safety-preflight](./plugins/agent-safety-preflight)
+- [sideledger](https://github.com/sohaibt/sideledger) - Local CLI and Claude Code hooks (`PostToolUse`, `PostToolUseFailure`, `UserPromptSubmit`) that record a per-turn receipt of what Claude Code changed outside the repo (deploys, pushes, database writes, cloud changes), rate irreversibility, redact secrets, and warn before commit. Pure Python stdlib, zero telemetry, MIT.
 
 ### MCP Servers
 - [AccInt](https://github.com/maxbaluev/accreted-intelligence) — Local-first Work Model MCP server and Claude Code/Codex/OpenCode plugin. Tools: `acc_retrieve`, `acc_act`; official registry `io.github.maxbaluev/accint`.
